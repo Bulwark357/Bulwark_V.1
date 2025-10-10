@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computing Fundamentals</title>
+  <style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('testrunv1.gif'); 
+    background-size: cover;                  
+    background-position: center;            
+    background-repeat: no-repeat;            
+    color: white;                            
+  }
+  h1 {
+    text-align: center;
+  }
+  
+</style>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>=WELCOME=</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+       
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Home</h2>
+      <p>Computing Fundamentals 1's Homepage</p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Computing Fundamentals 1's 1st Sem Finals Project Part 1</p>
+    </section>
+
+    
+  </main>
+
