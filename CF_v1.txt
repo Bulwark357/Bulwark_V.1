@@ -8,16 +8,33 @@
   body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-image: url('testrunv1.gif'); 
+    background-image: url('testrun6.jpg'); 
     background-size: cover;                  
-    background-position: center;            
+    background-position: top center;            
     background-repeat: no-repeat;            
     color: white;                            
   }
   h1 {
     text-align: center;
+     font-weight: bold; 
+  color: white;       
+  text-shadow: 
+    -1px -1px 0 black,
+     1px -1px 0 black,
+    -1px  1px 0 black,
+     1px  1px 0 black; 
   }
-  
+  .info-box {
+  width: 60%;                 
+  margin: 20px auto;          
+  padding: 20px;              
+  background-color: rgba(255, 255, 255, 0.2); 
+  border: 2px solid teal;    
+  border-radius: 10px;        
+  text-align: center;         
+  color: white;               
+}
+
 </style>
 
   <link rel="stylesheet" href="styles.css" />
@@ -25,6 +42,10 @@
 <body>
   <header>
     <h1>=WELCOME=</h1>
+    
+    <div class="info-box">
+  <p>Computing Fundamentals Final PT</p>
+</div>
     <nav>
       <ul>
         <li><a href="#home">Home</a></li>
@@ -47,4 +68,5 @@
 
     
   </main>
+
 
