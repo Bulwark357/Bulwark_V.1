@@ -30,7 +30,7 @@
   margin: 20px auto;          
   padding: 20px;              
   background-color: rgba(0, 0, 0, 0.5); 
-  border: 2px solid white;    
+  border: 2px solid teal;    
   border-radius: 10px;        
   text-align: center;         
   color: white;               
